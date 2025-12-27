@@ -1,0 +1,45 @@
+@font-face {
+    font-family: FontPrincipal;
+    src: url(..//fonts/Kiona-Regular.ttf);
+  }
+
+
+
+
+
+/*////////////////// variaveis para aplicar no site //////////////////////////////*/
+
+:root {
+    --cor-1: #f19308;
+    --Cor-2: #f1a71b;
+    --Cor-3: #f1b124;
+    --cor-4: #f1bb2d;
+    --cor-5: #f2c140;
+    --cor-6: #f3c751;
+    --font: FontPrincipal;
+    --font2: cocogoose2;
+}
+
+/* ///////////////////////variaveis para aplicar no site ////////////////////////*/
+
+
+
+
+
+
+
+.login{
+    width: 400px;
+    margin: auto;
+}
+.container{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+
+
+
+
+

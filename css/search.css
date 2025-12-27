@@ -1,0 +1,34 @@
+@font-face {
+    font-family: FontPrincipal;
+    src: url(../fonts/Kiona-Regular.ttf);
+  }
+
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+/*////////////////// variaveis para aplicar no site //////////////////////////////*/
+
+:root {
+    --cor-1: #f19308;
+    --Cor-2: #f1a71b;
+    --Cor-3: #f1b124;
+    --cor-4: #f1bb2d;
+    --cor-5: #f2c140;
+    --cor-6: #f3c751;
+    --font: FontPrincipal;
+    --font2: cocogoose2;
+}
+
+/* ///////////////////////variaveis para aplicar no site ////////////////////////*/
+
+
+
+
+.cardquarto{
+    width: 100%;
+    border: 1px solid black;
+}
+
+
+
+

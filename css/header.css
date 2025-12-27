@@ -1,0 +1,177 @@
+@font-face {
+    font-family: FontPrincipal;
+    src: url(../fonts/Kiona-Regular.ttf);
+  }
+
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+/*////////////////// variaveis para aplicar no site //////////////////////////////*/
+
+:root {
+    --cor-1: #f19308;
+    --Cor-2: #f1a71b;
+    --Cor-3: #f1b124;
+    --cor-4: #f1bb2d;
+    --cor-5: #f2c140;
+    --cor-6: #f3c751;
+    --font: FontPrincipal;
+    --font2: cocogoose2;
+}
+
+/* ///////////////////////variaveis para aplicar no site ////////////////////////*/
+
+
+
+
+
+/* /////////////////////////inicio navbar desktop ////////////////////////// */
+.cabeçalho {
+    background-color: var(--cor-1);
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   
+}
+
+
+.top-links {
+    display: flex;
+    margin-left: 30px;
+}
+
+.link a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-family: var(--font);
+}
+.logoDesk img{
+    width: 90px;
+
+}
+
+
+
+.icones i {
+    color: #fff;
+    font-size: 40px;
+    margin-right: 25px;
+    text-decoration: none;
+    position: relative;
+   
+}
+
+
+
+.navegação {
+    background-color: var(--Cor-3);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navegação a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: var(--font);
+    font-size: 15px;
+}
+
+
+/*///////////////////////////////////////// fim do navabar desktop //////////////////////////////////*/
+
+
+
+
+
+
+
+
+
+/* ///////////////////////////////inicio navbar tablet e telefone ///////////////////////////////////*/
+.iconeSmatphone {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.logoSmart {
+    display: flex;
+    justify-content: center;
+}
+.iconeSmatphone a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+    color: #fff;
+}
+.iconeSmatphone p{
+    font-size: 15px;
+    margin-top: 12px;
+    font-family: var(--font);
+}
+
+.iconeSmatphone i {
+    text-decoration: none;
+    color: white;
+    font-size: 32px;
+}
+.sair{
+    display: flex;
+    align-items: center;
+    font-family: var(--font);
+    font-size: 4px;
+    margin-top: -4px;
+}
+
+.linha {
+    width: 100%;
+    height: 2px;
+    background-color: var(--cor-6);
+    margin: 0;
+    padding: 0;
+}
+
+
+.tituloOffcanvas {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.nav-item a {
+    color: white;
+    font-size: 15px;
+    font-family: var(--font);
+}
+
+#offcanvasNavbar {
+    background-color: var(--cor-1);
+    border: none;
+    width: 80%;
+}
+
+.cor {
+    background-color: var(--cor-1);
+}
+
+.logo img {
+    width: 90px;
+}
+
+/* //////////////////////////fim navbar tablet e telefone/////////////////////////////// */
+
+
+
+
+
+
+
